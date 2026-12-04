@@ -565,6 +565,11 @@ footer a:hover { color: white; }
 @media (max-width: 480px) {
   .btn-primary-lg { width: 100%; justify-content: center; padding: 14px 20px; }
   .hero-actions { width: 100%; }
+  .nav-cta .btn-ghost { display: none; }
+  .nav-cta .btn-primary { white-space: nowrap; }
+}
+@media (max-width: 380px) {
+  .nav-cta-long { display: none; }
 }
 
 /* ── RECEIPT FORM ── */
@@ -679,7 +684,7 @@ textarea.form-input { resize: vertical; }
   </ul>
   <div class="nav-cta">
     <a href="/dashboard" class="btn-ghost" id="rcptNavGhost">Dashboard</a>
-    <a href="/receipt#cta" class="btn-primary" id="rcptNavPrimary">Create Receipt →</a>
+    <a href="/receipt#cta" class="btn-primary" id="rcptNavPrimary">Create<span class="nav-cta-long"> Receipt</span> →</a>
   </div>
 </nav>
 

@@ -620,6 +620,11 @@ footer a:hover { color: white; }
 @media (max-width: 480px) {
   .btn-primary-lg { width: 100%; justify-content: center; padding: 14px 20px; }
   .hero-actions { width: 100%; }
+  .nav-cta .btn-ghost { display: none; }
+  .nav-cta .btn-primary { white-space: nowrap; }
+}
+@media (max-width: 380px) {
+  .nav-cta-long { display: none; }
 }
 
 /* ── INVOICE MODAL ── */
@@ -762,7 +767,7 @@ footer a:hover { color: white; }
   </ul>
   <div class="nav-cta">
     <a href="/dashboard" class="btn-ghost">Dashboard</a>
-    <a href="/invoice#cta" class="btn-primary">Create Invoice →</a>
+    <a href="/invoice#cta" class="btn-primary">Create<span class="nav-cta-long"> Invoice</span> →</a>
   </div>
 </nav>
 
